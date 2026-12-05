@@ -1,0 +1,38 @@
+Build the .jar on GitHub (nothing to install)
+============================================
+
+1. Go to https://github.com/signup and make a free account (skip if you have one).
+
+2. Create a repository:
+   - Click the + in the top-right corner > New repository.
+   - Name it anything, e.g. durabilityinfo-keybind.
+   - Leave everything else as-is and click "Create repository".
+
+3. Upload the files:
+   - On the new repository's page, click the link "uploading an existing file".
+   - Open the unzipped DurabilityInfo-Keybind folder on your computer.
+   - Select EVERYTHING inside it (Ctrl+A), including the ".github" folder,
+     and drag it onto the GitHub page.
+   - Wait for the upload to finish, then click "Commit changes".
+
+4. Get the jar:
+   - Click the "Actions" tab at the top of the repository.
+   - Click the run named "Build mod". It takes about 5 minutes.
+     A green check means it's done.
+   - Scroll to the bottom to "Artifacts" and click "DurabilityInfo-Keybind-jar".
+     That downloads a .zip with the .jar inside.
+
+5. Unzip it, then put durabilityinfo-2.0.0-keybind-neoforge-26.2.jar in your
+   mods folder in place of the old DurabilityInfo jar.
+
+If the Actions tab shows no run after uploading:
+   The ".github" folder probably didn't upload. Fix it like this:
+   - On the repository page click Add file > Create new file.
+   - In the name box type exactly:  .github/workflows/build.yml
+   - Open .github\workflows\build.yml from the unzipped folder in Notepad,
+     copy all of it, and paste it into the big text box on GitHub.
+   - Click "Commit changes". The build starts automatically.
+
+If the run shows a red X:
+   Click it, click "build", open the step with the red X, and send Claude
+   the error text.

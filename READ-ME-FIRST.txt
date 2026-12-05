@@ -1,0 +1,31 @@
+DurabilityInfo 2.0.0 - keybind edition (NeoForge, Minecraft 26.2)
+==================================================================
+
+What changed
+------------
+Adds a key that opens DurabilityInfo's settings screen while you're playing.
+  Default key: Numpad 2
+  Change it in: Options > Controls > Key Binds > Miscellaneous
+               ("Open DurabilityInfo Settings")
+Nothing else in the mod is changed.
+
+How to build it (Windows)
+-------------------------
+1. Install Java 25 if you don't have it:
+   https://adoptium.net/temurin/releases/?version=25
+   (Choose the JDK .msi installer, and tick "Set JAVA_HOME" during install.)
+2. Unzip this folder anywhere, e.g. your Desktop.
+3. Double-click BUILD-KEYBIND.bat.
+   The first build downloads Minecraft and NeoForge, so give it 5-10 minutes.
+4. When it says Done, a file named
+     durabilityinfo-2.0.0-keybind-neoforge-26.2.jar
+   will be sitting next to BUILD-KEYBIND.bat.
+5. In your mods folder, delete the old DurabilityInfo jar and drop this one in.
+   Your existing settings are kept.
+
+If the build fails, send Claude the error text from the window.
+
+Credits: DurabilityInfo by Cukkoo, MIT License (see LICENSE).
+Original: https://github.com/Cukkoo12/durabilityinfo
+This is an unofficial personal edit. Updating to a new official release
+will remove the keybind.
